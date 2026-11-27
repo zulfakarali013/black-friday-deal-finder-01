@@ -1,0 +1,6 @@
+[
+  { "file": "1-board-list.jpg", "path": "#/?view=list", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-compare-beats.jpg", "path": "#/?cat=Audio&cmp=beats-studio-pro", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-search-dyson.jpg", "path": "#/?q=dyson&min=20&view=list", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "#/?verdict=low", "viewport": { "width": 390, "height": 844 } }
+]

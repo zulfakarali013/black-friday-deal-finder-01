@@ -1,0 +1,52 @@
+/* Base: colors, type and the controls shared by every view. System fonts only, nothing loaded. */
+:root {
+  --ink: #14231c;
+  --ink-2: #3c4b43;
+  --muted: #5f6b64;
+  --paper: #f4f1e8;
+  --card: #fffdf7;
+  --line: #d9d3c3;
+  --acid: #e8ff5a;
+  --low: #0f7a45;
+  --strong: #1f6f8b;
+  --fair: #5a5f8f;
+  --routine: #7a746a;
+  --list: #b4441c;
+  --radius: 10px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 15px/1.4 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--strong); outline-offset: 2px; }
+.loading { padding: 40px; font-size: 18px; }
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--routine);
+  white-space: nowrap;
+}
+.badge.v-low { background: var(--low); }
+.badge.v-strong { background: var(--strong); }
+.badge.v-fair { background: var(--fair); }
+.badge.v-routine { background: var(--routine); }
+.badge.v-list { background: var(--list); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .chip, .deal, .go { transition: background-color .15s, border-color .15s, transform .15s; }
+}

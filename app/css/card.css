@@ -1,0 +1,38 @@
+/* A deal card. */
+.deal {
+  display: flex; flex-direction: column; gap: 5px;
+  padding: 12px 13px; border: 1px solid var(--line); border-left: 5px solid var(--routine);
+  border-radius: var(--radius); background: var(--card);
+}
+.deal.v-low { border-left-color: var(--low); }
+.deal.v-strong { border-left-color: var(--strong); }
+.deal.v-fair { border-left-color: var(--fair); }
+.deal.v-list { border-left-color: var(--list); }
+.deal header { display: flex; align-items: center; gap: 6px; }
+.deal .off { font-weight: 800; font-size: 14px; color: var(--ink); background: var(--acid); padding: 1px 7px; border-radius: 5px; }
+.deal .score {
+  margin-left: auto; font-weight: 800; font-size: 13px;
+  border: 2px solid var(--ink); border-radius: 999px; min-width: 30px; text-align: center; padding: 0 5px;
+}
+.deal h3 { margin: 2px 0 0; font-size: 16px; line-height: 1.25; }
+.deal .where { margin: 0; font-weight: 700; font-size: 14px; }
+.deal .where span { font-weight: 400; color: var(--muted); }
+.deal .price { margin: 2px 0 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.deal .price strong { font-size: 24px; letter-spacing: -.02em; }
+.deal .price s { color: var(--muted); font-size: 15px; }
+.deal .price em { font-style: normal; font-size: 13px; color: var(--low); font-weight: 700; }
+.deal .ev { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+.deal.v-list .ev { color: var(--list); font-weight: 600; }
+.deal .cond { margin: 0; font-size: 13px; font-weight: 700; color: var(--list); }
+.deal footer { margin-top: auto; padding-top: 6px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 5px; }
+.deal .src { margin: 0; font-size: 12.5px; color: var(--muted); }
+.cmp { align-self: start; border: 0; padding: 0; background: none; font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.cmp.best { color: var(--low); }
+.cmp.worse { color: var(--list); }
+.solo { font-size: 13px; color: var(--muted); }
+.go {
+  display: inline-block; align-self: start;
+  padding: 6px 11px; border-radius: 7px; background: var(--ink); color: #fff;
+  font-size: 14px; font-weight: 700; text-decoration: none;
+}
+.go:hover { background: #24402f; }
